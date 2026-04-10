@@ -166,9 +166,9 @@ input[type="text"] {
     font-family: 'Orbitron', sans-serif;
     font-weight: 700;
     letter-spacing: 1px;
-    border-radius: 15px;
     border: none;
-    background:linear-gradient(to right, #44CE49,#5BB35E, #86DF8A);
+    background:linear-gradient(to right, #4484ce,#5b9ab3, #86dfdf);
+    border-radius: 15px;
     color: white;
     box-shadow: 
     0 0 6px 1px rgba(80, 230, 50, 0.3),
